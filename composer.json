@@ -1,0 +1,18 @@
+{
+  "name": "coinwaka/coinwaka-php",
+  "description": "Official PHP SDK for the Coinwaka Pay API.",
+  "type": "library",
+  "keywords": ["coinwaka", "payments", "crypto", "mpesa", "usdt", "payment-gateway"],
+  "license": "MIT",
+  "require": {
+    "php": ">=8.1",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Coinwaka\\": "src/"
+    }
+  },
+  "minimum-stability": "stable"
+}
